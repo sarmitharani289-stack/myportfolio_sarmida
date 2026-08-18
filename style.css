@@ -1,0 +1,578 @@
+/* ============================= */
+/* RESET */
+/* ============================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ============================= */
+/* BODY */
+/* ============================= */
+
+body {
+    font-family: Arial, "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+
+    min-height: 100vh;
+
+    color: #2e1065;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f5f3ff,
+            #ede9fe,
+            #e9d5ff
+        );
+
+    background-attachment: fixed;
+}
+
+
+/* ============================= */
+/* NAVIGATION BAR */
+/* ============================= */
+
+nav {
+    width: 100%;
+
+    padding: 18px 6%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    background: linear-gradient(
+        90deg,
+        #4c1d95,
+        #6d28d9,
+        #9333ea
+    );
+
+    box-shadow:
+        0 5px 20px rgba(76, 29, 149, 0.3);
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+}
+
+
+/* Logo */
+
+nav h2 {
+    color: white;
+
+    font-size: 28px;
+
+    letter-spacing: 1px;
+}
+
+
+/* Navigation List */
+
+nav ul {
+    list-style: none;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+
+/* Navigation Buttons */
+
+nav ul li a {
+    display: block;
+
+    padding: 11px 18px;
+
+    text-decoration: none;
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    border-radius: 25px;
+
+    transition: all 0.3s ease;
+}
+
+
+/* Navigation Hover */
+
+nav ul li a:hover {
+    background: white;
+
+    color: #6d28d9;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 6px 15px rgba(255, 255, 255, 0.3);
+}
+
+
+/* ============================= */
+/* HOME PAGE */
+/* ============================= */
+
+.home {
+    min-height: calc(100vh - 80px);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 50px 20px;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(168, 85, 247, 0.25),
+            transparent 35%
+        ),
+
+        radial-gradient(
+            circle at bottom right,
+            rgba(124, 58, 237, 0.25),
+            transparent 35%
+        );
+}
+
+
+.home-content {
+    max-width: 800px;
+
+    animation: fadeIn 1s ease;
+}
+
+
+/* Main Heading */
+
+.home h1 {
+    font-size: clamp(45px, 7vw, 72px);
+
+    margin-bottom: 15px;
+
+    color: #2e1065;
+}
+
+
+.home h1 span {
+    background: linear-gradient(
+        90deg,
+        #6d28d9,
+        #9333ea,
+        #c026d3
+    );
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+}
+
+
+/* Subtitle */
+
+.home h2 {
+    font-size: 28px;
+
+    margin-bottom: 20px;
+
+    color: #6d28d9;
+}
+
+
+/* Description */
+
+.home p {
+    max-width: 650px;
+
+    margin: auto;
+
+    margin-bottom: 35px;
+
+    font-size: 18px;
+
+    line-height: 1.8;
+
+    color: #5b21b6;
+}
+
+
+/* ============================= */
+/* BUTTONS */
+/* ============================= */
+
+button {
+    padding: 14px 28px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #6d28d9,
+            #9333ea,
+            #c026d3
+        );
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+
+    box-shadow:
+        0 8px 20px rgba(109, 40, 217, 0.3);
+}
+
+
+button:hover {
+    transform: translateY(-4px) scale(1.03);
+
+    box-shadow:
+        0 12px 25px rgba(109, 40, 217, 0.4);
+}
+
+
+/* ============================= */
+/* OTHER PAGES */
+/* ============================= */
+
+.page {
+    min-height: 80vh;
+
+    padding: 70px 8%;
+
+    text-align: center;
+}
+/* Main page headings */
+
+.page h1 {
+    font-size: 42px;
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+
+
+
+
+
+/* ============================= */
+/* CARDS */
+/* ============================= */
+
+.card {
+    width: min(800px, 90%);
+
+    margin: 25px auto;
+
+    padding: 30px;
+
+    background: white;
+
+    border-radius: 18px;
+
+    border: 1px solid #ddd6fe;
+
+    box-shadow:
+        0 10px 30px rgba(76, 29, 149, 0.12);
+
+    transition: all 0.3s ease;
+}
+/* ============================= */
+/* PROFESSIONAL PURPLE CARDS */
+/* ============================= */
+
+.card {
+    width: min(800px, 90%);
+
+    margin: 25px auto;
+
+    padding: 30px;
+
+    background: white;
+
+    border-radius: 18px;
+
+    /* Normal border */
+    border-top: 1px solid #ddd6fe;
+    border-bottom: 1px solid #ddd6fe;
+
+    /* Purple left and right borders */
+    border-left: 5px solid #7c3aed;
+    border-right: 5px solid #7c3aed;
+
+    box-shadow:
+        0 10px 30px rgba(76, 29, 149, 0.12);
+
+    transition: all 0.3s ease;
+}
+
+
+/* Card Hover */
+
+.card:hover {
+    transform: translateY(-8px);
+
+    border-left-color: #c026d3;
+    border-right-color: #c026d3;
+
+    box-shadow:
+        0 18px 40px rgba(109, 40, 217, 0.20);
+}
+
+
+/* Card Hover */
+
+.card:hover {
+    transform: translateY(-8px);
+
+    border-color: #a855f7;
+
+    box-shadow:
+        0 18px 40px rgba(109, 40, 217, 0.2);
+}
+
+
+/* Card Heading */
+
+.card h2 {
+    margin-bottom: 12px;
+
+    color: #6d28d9;
+}
+
+
+/* Card Text */
+
+.card p {
+    color: #6b21a8;
+
+    line-height: 1.7;
+
+    font-size: 16px;
+}
+
+
+/* ============================= */
+/* EDUCATION TABLE */
+/* ============================= */
+
+table {
+    width: 80%;
+
+    margin: 30px auto;
+
+    border-collapse: collapse;
+
+    background: white;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 10px 30px rgba(76, 29, 149, 0.15);
+}
+
+
+/* Table Header */
+
+th {
+    padding: 16px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #6d28d9,
+            #9333ea
+        );
+
+    color: white;
+
+    font-size: 18px;
+}
+
+
+/* Table Data */
+
+td {
+    padding: 16px;
+
+    border: 1px solid #ddd6fe;
+
+    color: #4c1d95;
+
+    font-size: 16px;
+}
+
+
+/* Table Hover */
+
+tr:hover {
+    background: #f3e8ff;
+}
+
+
+/* ============================= */
+/* CONTACT LINKS */
+/* ============================= */
+
+.card a {
+    color: #7e22ce;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+
+.card a:hover {
+    color: #c026d3;
+
+    text-decoration: underline;
+}
+
+
+/* ============================= */
+/* FOOTER */
+/* ============================= */
+
+footer {
+    padding: 22px;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            90deg,
+            #4c1d95,
+            #6d28d9,
+            #9333ea
+        );
+
+    color: white;
+
+    margin-top: 20px;
+}
+
+
+/* ============================= */
+/* ANIMATION */
+/* ============================= */
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+
+}
+
+
+/* ============================= */
+/* MOBILE RESPONSIVE */
+/* ============================= */
+
+@media (max-width: 900px) {
+
+    nav {
+        flex-direction: column;
+
+        gap: 18px;
+
+        padding: 20px;
+    }
+
+
+    nav ul {
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+
+    nav ul li a {
+        padding: 9px 14px;
+
+        font-size: 14px;
+    }
+
+
+    .home h1 {
+        font-size: 45px;
+    }
+
+
+    .home h2 {
+        font-size: 22px;
+    }
+
+
+    .home p {
+        font-size: 16px;
+    }
+
+
+    .page {
+        padding: 50px 5%;
+    }
+
+
+    .page h1 {
+        font-size: 35px;
+    }
+
+
+    .card {
+        width: 100%;
+    }
+
+
+    table {
+        width: 100%;
+
+        font-size: 14px;
+    }
+
+
+    th,
+    td {
+        padding: 10px;
+    }
+
+}
